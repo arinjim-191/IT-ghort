@@ -1,0 +1,8 @@
+{
+  "name": "IT Ghor Institute - Career Learning Platform",
+  "description": "A high-performance educational landing page for an IT institute, featuring course listings, student testimonials, FAQ, and an AI-powered course advisor using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
